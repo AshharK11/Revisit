@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-     <link rel = "stylesheet" href="style.css"
+     <link rel = "stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Revisit</title>
@@ -20,77 +20,82 @@
     </header>
 
 <main>
-    <form>
-        <div>
-            <label for = "ProblemName"> Problem Name: </label>
-            <input type = "text" id = "ProblemName">
-        </div>
-        <div>
-            <label for = "link"> URL: </label>
-            <input type = "url" id = "link">
-        </div>
-        <div>
-            <label for = "Diff"> Difficulty: </label>
-            <select id = "Diff" >
-                <option value = "Hard">Hard</option>
-                <option value = "Medium">Medium</option>
-                <option value = "Easy">Easy</option>
-            </select>
-        </div>
-        <div>
-            <label for = "TN"> Topic Name</label>
-            <select id = "TN">
-                <option value = "A&H"> Array and Hashing </option>
-                <option value = "TP"> Two Pointers </option>
-                <option value = "Stack"> Stack </option>
-            </select>
-        </div>
-        <div>
-            <label for = "date"> Date Solved</label>
-            <input type="date" id="date">
-        </div>
-        <div>
-            <input type = "checkbox" value = "Struggled" id="Strug">
-            <label for = "Strug">I Struggled</label> 
-        </div>
-        <input type = "submit" value = "Add Problem" >
-    </form>
-    <table>
-        <h2>My problems</h2>
-        <thead>
-            <tr>
-                <th>Name</th>
-                <th>Difficulty</th>
-                <th>Topic</th>
-                <th>Date Solved</th>
-                <th>struggled</th>
-            </tr>
-            <tbody>
+    <section>
+        <h2>Add a problem</h2>
+        <form>
+            <div>
+                <label for = "ProblemName"> Problem Name: </label>
+                <input type = "text" id = "ProblemName">
+            </div>
+            <div>
+                <label for = "link"> URL: </label>
+                <input type = "url" id = "link">
+            </div>
+            <div>
+                <label for = "Diff"> Difficulty: </label>
+                <select id = "Diff" >
+                    <option value = "Hard">Hard</option>
+                    <option value = "Medium">Medium</option>
+                    <option value = "Easy">Easy</option>
+                </select>
+            </div>
+            <div>
+                <label for = "TN"> Topic Name</label>
+                <select id = "TN">
+                    <option value = "A&H"> Array and Hashing </option>
+                    <option value = "TP"> Two Pointers </option>
+                    <option value = "Stack"> Stack </option>
+                </select>
+            </div>
+            <div>
+                <label for = "date"> Date Solved</label>
+                <input type="date" id="date">
+            </div>
+            <div>
+                <input type = "checkbox" value = "Struggled" id="Strug">
+                <label for = "Strug">I Struggled</label> 
+            </div>
+            <input type = "submit" value = "Add Problem" >
+        </form>
+    </section>
+        <section>
+            <h2>My problems</h2>
+        <table>
+            <thead>
                 <tr>
-                    <td><a href = "https://neetcode.io/problems/two-integer-sum/question?list=neetcode150" >Two Sum</a></td>
-                    <td>Easy</td>
-                    <td>Array and Hashing</td>
-                    <td>22 Dec 2026</td>
-                    <td>No</td>
+                    <th>Name</th>
+                    <th>Difficulty</th>
+                    <th>Topic</th>
+                    <th>Date Solved</th>
+                    <th>struggled</th>
                 </tr>
-                <tr>
-                    <td><a href ="https://neetcode.io/problems/validate-parentheses/question?list=neetcode150">Valid Parentheses</a></td>
-                    <td>Easy</td>
-                    <td>Stack</td>
-                    <td>24 Dec 2026</td>
-                    <td>No</td>
-                </tr>
-                <tr>
-                    <td><a href = "https://neetcode.io/problems/three-integer-sum/question?list=neetcode150">3Sum</a></td>
-                    <td>Medium</td>
-                    <td>Two Pointers</td>
-                    <td>26 Dec 2026</td>
-                    <td>yes</td>
-                </tr>
-                
-            </tbody>
-        </thead>
-    </table>
+            </thead>
+                <tbody>
+                    <tr>
+                        <td><a href = "https://neetcode.io/problems/two-integer-sum/question?list=neetcode150" >Two Sum</a></td>
+                        <td>Easy</td>
+                        <td>Array and Hashing</td>
+                        <td>22 Dec 2026</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <td><a href ="https://neetcode.io/problems/validate-parentheses/question?list=neetcode150">Valid Parentheses</a></td>
+                        <td>Easy</td>
+                        <td>Stack</td>
+                        <td>24 Dec 2026</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <td><a href = "https://neetcode.io/problems/three-integer-sum/question?list=neetcode150">3Sum</a></td>
+                        <td>Medium</td>
+                        <td>Two Pointers</td>
+                        <td>26 Dec 2026</td>
+                        <td>yes</td>
+                    </tr>
+                    
+                </tbody>
+        </table>
+    </section>
 </main>
 <footer>
     <p>Built by Ashhar</p>

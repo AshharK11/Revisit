@@ -31,3 +31,8 @@ input[type = "submit"]{
     padding : 10px 16px;
     cursor: pointer;
 }
+main{
+    display:flex;
+    gap : 40px;
+    align-items: flex-start;
+}
