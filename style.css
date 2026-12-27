@@ -1,0 +1,33 @@
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background: #f4f7fb;
+    color: #222;
+    padding: 20px;
+}
+h1{
+    color: steelblue;
+}
+form div{
+    margin-bottom: 12px;
+}
+table{
+    border-collapse: collapse;
+}
+th,td {
+    border : 1px solid #ccc;
+    padding : 10px;
+}
+th{
+        background : lightblue;
+        color : black;
+}
+tbody tr:nth-child(even){
+    background: #e8eef6;
+}
+input[type = "submit"]{
+    background : steelblue;
+    color : white;
+    border : none;
+    padding : 10px 16px;
+    cursor: pointer;
+}
