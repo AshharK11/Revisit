@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,5 +17,43 @@
             </ol>
         </hgroup>
     </header>
+
+<main>
+    <form>
+        <div>
+            <label for = "ProblemName"> Problem Name: </label>
+            <input type = "text" id = "ProblemName">
+        </div>
+        <div>
+            <label for = "link"> URL: </label>
+            <input type = "url" id = "link">
+        </div>
+        <div>
+            <label for = "Diff"> Difficulty: </label>
+            <select id = "Diff" >
+                <option value = "Hard">Hard</option>
+                <option value = "Medium">Medium</option>
+                <option value = "Easy">Easy</option>
+            </select>
+        </div>
+        <div>
+            <label for = "TN"> Topic Name</label>
+            <select id = "TN">
+                <option value = "A&H"> Array and Hashing </option>
+                <option value = "TP"> Two Pointers </option>
+                <option value = "Stack"> Stack </option>
+            </select>
+        </div>
+        <div>
+            <label for = "date"> Date Solved</label>
+            <input type="date" id="date">
+        </div>
+        <div>
+            <input type = "checkbox" value = "Struggled" id="Strug">
+            <label for = "Strug">I Struggled</label> 
+        </div>
+        <input type = "submit" value = "Add Problem" >
+    </form>
+</main>
 </body>
 </html>
